@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import Navbar from './components/Navbar';
 import HeroSection from './components/sections/HeroSection';
 import SummarySection from './components/sections/SummarySection';
@@ -102,6 +103,8 @@ export default function App() {
           {toastMessage}
         </div>
       )}
+
+      <Analytics />
     </div>
   );
 }
